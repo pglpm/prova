@@ -20,8 +20,8 @@ These are its main features:
   [nonparametric](https://dictionary.apa.org/nonparametric).
 - **No assumptions about functional dependence** between data variates.
   The analysis and inferences are therefore more general than those by
-  neural networks, random forests, regression trees, or similar
-  machine-learning algorithms.
+  linear regression, generalized linear models, neural networks, random
+  forests, regression trees, or similar machine-learning algorithms.
 - **No approximations** such as Laplace’s approximation, variational
   inference, and similar.
 - Any combination of **binary**, **nominal**, **ordinal**,
