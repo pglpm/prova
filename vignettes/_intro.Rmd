@@ -1,10 +1,10 @@
 ---
-title: "An introduction to probabilistic-statistical variate analysis"
+title: "Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with Prova"
 output:
   rmarkdown::html_vignette:
     number_sections: true
 vignette: >
-  %\VignetteIndexEntry{An introduction to probabilistic-statistical variate analysis}
+  %\VignetteIndexEntry{Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with Prova}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
