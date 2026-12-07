@@ -1,4 +1,4 @@
-# An introduction to probabilistic-statistical variate analysis
+# Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with Prova
 
 This vignette gives an introduction and guide to the kinds of *Bayesian
 nonparametric inference* that can be done with **Prova**, by means of a

@@ -1,5 +1,9 @@
 # Changelog
 
+## Prova v3.0.5
+
+- Updated title of introductory vignette.
+
 ## Prova v3.0.4
 
 - Function
