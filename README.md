@@ -17,7 +17,7 @@
 A versatile R package for general-purpose probabilistic and statistical data analysis and inference, including specialized kinds of analysis. These are its main features:
 
 - **No modelling assumptions** such as gaussianity, linearity, or any other kind of parametric model. The analysis and inferences are fully [nonparametric](https://dictionary.apa.org/nonparametric).
-- **No assumptions about functional dependence** between data variates. The analysis and inferences are therefore more general than those by neural networks, random forests, regression trees, or similar machine-learning algorithms.
+- **No assumptions about functional dependence** between data variates. The analysis and inferences are therefore more general than those by linear regression, generalized linear models, neural networks, random forests, regression trees, or similar machine-learning algorithms.
 - **No approximations** such as Laplace's approximation, variational inference, and similar.
 - Any combination of **binary**, **nominal**, **ordinal**, **continuous**, **discrete** data. Continuous data can be bounded, unbounded, **censored**, and rounded.
 - **Automatic [imputation](https://dictionary.apa.org/imputation)** of missing data: all sample data are used, even those that lack some variate values. The imputation is done with a principled method (the marginalization rule of probability theory), rather than ad-hoc procedures.
@@ -29,7 +29,7 @@ A versatile R package for general-purpose probabilistic and statistical data ana
 - **[Base-rate](https://dictionary.apa.org/base-rate-fallacy) correction** for inferences about out-of-population data, or for inclusion of priors, by means of Bayes's theorem.
 - **Automated Markov-chain Monte Carlo** computation. Users unfamiliar with Monte Carlo methods don't have to worry, because the computations are handled automatically.
 
-The package essentially performs Bayesian nonparametric inference (also called "density inference" or "inference under exchangeability"), which makes most of the features above possible.
+The package essentially performs **Bayesian nonparametric inference** (also called "density inference" or "inference under exchangeability"), which makes most of the features above possible.
 
 <br>
 
