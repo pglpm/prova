@@ -503,7 +503,7 @@ K <- learn(
 )
 #> 
 #> Saving output in directory
-#> /tmp/RtmplReDQo/prova-V1_D3_S10_261210T140544_1c5f6c676470
+#> /tmp/Rtmpu1qChd/prova-V1_D3_S10_261210T140906_1c4c54a5a0a9
 #> Prova v3.0.5.
 #> Registered socket cluster with 1 nodes on host ‘localhost’.
 #> Learning from 3 datapoints, 1 variates.
@@ -530,9 +530,9 @@ K <- learn(
 #> max needed thinning: 3.194 -- 3.194
 #> log-averages: -2.623 -- -1.21
 #> Plotting final Monte Carlo traces and marginal samples...
-#> Total computation time: 33 secs
-#> Average preparation & finalization time: 32 secs.
-#> Average Monte Carlo time per chain: 0.68 secs.
+#> Total computation time: 31 secs
+#> Average preparation & finalization time: 30 secs.
+#> Average Monte Carlo time per chain: 0.6 secs.
 #> Max total memory used: approx 340MB.
 #> Max memory used per node: approx 340MB.
 #> Removing temporary output files.
@@ -540,7 +540,7 @@ K <- learn(
 #> 
 #> **********************************************************
 #> Output saved in directory
-#> /tmp/RtmplReDQo/prova-V1_D3_S10_261210T140544_1c5f6c676470
+#> /tmp/Rtmpu1qChd/prova-V1_D3_S10_261210T140906_1c4c54a5a0a9
 #> **********************************************************
 
 ## Check the structure of the produced `K` object:
